@@ -1,0 +1,7 @@
+# Ignore the large data files
+data/raw/
+data/processed/
+
+# Ignore Python cache
+__pycache__/
+*.pyc
